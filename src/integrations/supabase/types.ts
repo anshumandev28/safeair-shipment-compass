@@ -1766,7 +1766,28 @@ export type Database = {
       }
     }
     Views: {
-      [_ in never]: never
+      public_company_settings: {
+        Row: {
+          company_name: string | null
+          email: string | null
+          phone: string | null
+          tagline: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          company_name?: string | null
+          email?: string | null
+          phone?: string | null
+          tagline?: string | null
+        }
+        Update: {
+          company_name?: string | null
+          email?: string | null
+          phone?: string | null
+          tagline?: string | null
+        }
+        Relationships: []
+      }
     }
     Functions: {
       has_any_role: {

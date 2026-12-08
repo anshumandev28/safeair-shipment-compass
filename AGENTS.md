@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project-specific architecture
+- Expose public company contact details only through a narrow read-only view, keeping the full settings table staff-only to prevent private business fields from leaking.
